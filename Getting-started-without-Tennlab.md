@@ -66,6 +66,10 @@ If you're using VSCode, right-click on the new `turtwig/` folder and <kbd> Open 
 
 If you're using the command-line, `cd turtwig`.
 
+First, you'll need to install some extra dependencies:
+
+    uv pip install -r requirements.txt
+
 You should now be able to run this command:
 
     python experiment_tenn2.py run config/241104-121312-connorsim_snn_eons-v01
