@@ -61,4 +61,91 @@ If both of these run without error, and `python --version` gives a version numbe
 
 ## Git
 
-Go here https://git-scm.com/downloads and follow the instructions to install Git.
+Go here https://git-scm.com/downloads and follow the instructions to install Git
+
+### Windows Installer Options
+
+<details> <summary> Windows users click here </summary>
+
+If prompted, use the following options: 
+
+![image](https://github.com/user-attachments/assets/3f6b0537-0c7b-4e31-9ede-fa11741cfad3)
+
+![image](https://github.com/user-attachments/assets/f311a1eb-897f-4676-9e0f-e72c11d5eceb)
+
+![image](https://github.com/user-attachments/assets/c6095898-b7ca-4d46-ac8d-3280ed490b7d)
+
+![image](https://github.com/user-attachments/assets/40ed458f-b8ee-4290-8493-eef0801e02b3)
+
+![image](https://github.com/user-attachments/assets/a4435545-244b-4a54-bab4-c80caeb84e9e)
+
+![image](https://github.com/user-attachments/assets/5f795ce4-a401-42bf-9adf-968197183cc7)
+
+Use the default selection for all other options.
+
+</details>
+
+### GUIs
+
+Some users may prefer to use a GUI to visualize commits. Git has a list of them here:  
+https://git-scm.com/downloads/guis
+
+I personally use Sublime Merge. It is sadly not free, but you may evaluate it without payment: https://www.sublimemerge.com/
+
+# Recommended
+
+## Windows Terminal
+
+This should be installed by default on most Windows 10 and 11 computers now. If not, look up how to install it.
+
+To run it, press the Start button and search for "Terminal".
+
+## VSCode
+
+We recommend you Install VSCode:  
+https://code.visualstudio.com/
+
+If you choose to use a more open-source editor such as VSCodium or VIM and its variants, I'll assume you know what you're doing. I may not be able to provide support concerning their usage or help troubleshoot LSP issues such as with BasedPyright et al. If you don't know what this paragraph means, don't worry about it.
+
+## openssh
+
+OpenSSH is included on most new Windows installs. If you are on a very old Windows 10 or older install, you may need to manually enable the feature, or install something like PuTTY. I may not be able to provide support for these.
+
+# Optional
+
+These pieces of software are very useful, but not necessary to have. They also require familiarity with the command line to install, so I won't cover detailed installation. Instead, I'll simply showcase why each one is useful:
+
+* `gsudo`
+
+    Some commands require that you have admin or root permissions.
+    If you're familiar with `sudo` on Linux-based systems, you know how easy it is to get an admin terminal or run a single command with admin privileges. `gsudo` is my favorite Windows equivalent.
+
+    Without `gsudo`: 
+
+    1. Open a new admin terminal by pressing <kbd> Start </kbd>, then type <kbd> Terminal </kbd>, and press <kbd> <kbd>Ctrl</kbd> + <kbd> Shift </kbd> + <kbd> Enter </kbd> </kbd>
+    2. Accept the UAC prompt
+    3. Navigate to where you want to run the command
+    4. Run your command
+
+    With `gsudo`:
+
+    1. At your existing prompt, type <kbd> gsudo <samp> \<your command here\> </samp> </kbd>
+    2. You [might](https://gerardog.github.io/gsudo/docs/credentials-cache) need to accept the UAC prompt.
+
+* `nushell`
+
+    A much faster shell than PowerShell. Much nicer commands, too. Still somewhat green in the teeth.
+
+* `zoxide` + `fzf`
+
+    To move around the filesystem at the command line, you use the `cd` command. However, this can be cumbersome. Here's a common scenario before I started using `zoxide`:
+
+    1. `cd` to go home
+    2. Type `cd Doc` and <kbd> Tab </kbd> to auto-complete to `cd Documents`, then press <kbd> Enter </kbd>
+    3. Type `cd pro` and <kbd> Tab </kbd> to auto-complete to `cd projects`, then press <kbd> Enter </kbd>
+    4. `ls` or `cd ./` and mash <kbd> Tab </kbd> because I can't remember the directory structure, then find what I'm looking for
+    5. Finally, I can `cd my_project` and get to where I wanted to go.
+
+    With `zoxide` installed and configured, I simply `cd my_` and I'm there (assuming I've been there before).
+
+    `fzf` is similarly useful for finding files with only parts of file names in mind.
