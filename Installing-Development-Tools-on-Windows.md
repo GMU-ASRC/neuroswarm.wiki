@@ -115,7 +115,7 @@ OpenSSH is included on most new Windows installs. If you are on a very old Windo
 
 These pieces of software are very useful, but not necessary to have. They also require familiarity with the command line to install, so I won't cover detailed installation. Instead, I'll simply showcase why each one is useful:
 
-* `gsudo`
+* `gsudo` for Windows
 
     Some commands require that you have admin or root permissions.
     If you're familiar with `sudo` on Linux-based systems, you know how easy it is to get an admin terminal or run a single command with admin privileges. `gsudo` is my favorite Windows equivalent.
