@@ -29,7 +29,8 @@ Now, follow the [instructions here](https://kenblu24.github.io/RobotSwarmSimulat
 
 Note: You should have already made a folder to store the project files such as `neuromorphic`, so you don't need to make an additional `swarm` folder as the guide suggests.
 
-If you encounter an error that contains: File C:\Users\Amrik Majumdar\Documents\neuroswarm-main\neuromorphic\.venv\Scripts\activate.ps1 cannot be loaded. The file C:\Users\Amrik Majumdar\Documents\neuroswarm-main\neuromorphic\.venv\Scripts\activate.ps1 is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+### ## ### ## If you encounter an error that contains: (e.g.)
+ > File C:\Users\Amrik Majumdar\Documents\neuroswarm-main\neuromorphic\.venv\Scripts\activate.ps1 cannot be loaded. The file C:\Users\Amrik Majumdar\Documents\neuroswarm-main\neuromorphic\.venv\Scripts\activate.ps1 is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
 
 Then you should open PowerShell as an administrator and paste the following command:
 > Set-ExecutionPolicy Bypass -Scope CurrentUser 
