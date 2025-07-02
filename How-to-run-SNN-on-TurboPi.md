@@ -18,7 +18,7 @@ First, open the terminal in your pc and go to your chosen directory.
         * If you haven't made a branch beforehand this will create one with the name entered
     * Grab the best.json file and rename it to the network folder name (i.e. 250423-031032-connorsim_snn_eons-v01.json)
     * Copy this file and paste it inside `turbopi/pi/networks/` folder
-    * NExt, edit `snn_milling_controller.py` file inside the `turbopi/pi` folder to have the same network file name (i.e. `250423-031032-connorsim_snn_eons-v01.json`).
+    * Next, edit `snn_milling_controller.py` file inside the `turbopi/pi` folder to have the same network file name (i.e. `250423-031032-connorsim_snn_eons-v01.json`).
     * Add your changes: `git add .` (Be sure to be at your branch)
     * Commit your changes: `git commit`
     * push your changes: `git push --set-upstream origin shan/snn-milling`
