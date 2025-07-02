@@ -3,6 +3,7 @@ git clone git@github.com:GMU-ASRC/turbopi.git
 git status
 git submodule init
 git submodule update --recursive
+
 cd pi
 git switch main
 git pull
