@@ -95,6 +95,90 @@ Note that the contents of caspian should get cloned to `~/neuromorphic/framework
 ### Setup `pyframework` virtual environment
 
 > [!important]
-> Don't forget to set the Python version with `pyenv global VERSION` BEFORE running any commands in this section!
+> Don't forget to set the Python version with `pyenv global VERSION` BEFORE running any commands in this section!  
+> Check by running `python --version` and `pip --version`. You should see the version you specified for both.  
+> Also, `which python` and `which pip` paths should say `shims` somewhere in the path.  
 
-    
+`cd` into the framework folder:
+
+    cd ~/neuromorphic/framework
+
+Now, let's use `uv` and `virtualenv` to create and enter the virtual environment.
+
+    pip install uv
+    uv pip install virtualenv
+    virtualenv pyframework
+    source pyframework/bin/activate
+
+`source pyframework/bin/activate` runs the `activate` file which sets up the `$PATH` and other shell/environment variables so that `python` uses the correct `pyframework` environment. However, `activate` is a `bash/sh/zsh` script. Users of other shells may need to run a different `activate.*` script. Run `find pyframework/bin/activate.*` to see the other activation scripts.
+
+Once you've activated the virtual environment and see `(pyframework)` at the beginning of your prompt, we can install the prereqs using `uv`:
+
+    uv pip install -r requirements.txt
+
+### Compiling framework
+
+To make the framework usable by Python, we need to compile it.
+
+Make sure you're in `framework`, i.e. `cd ~/neuromorphic/framework`.
+
+    bash scripts/create_env.sh
+
+This will do its own setup of the environment, clone `eons` to `framework/eons`, and then run `update_env.sh` which compiles the framework.
+
+> [!note]
+> If this step fails, try using these commits for `framework`, `eons`, and `caspian`:
+> ```console
+> git checkout d4760b9ff485eced57cdcd8b69b3b39b328309d7
+> cd eons; git checkout abe8b5222a2e26a43147a7ac0f0bbf718f512426
+> cd ../processors/caspian; git checkout ea9cc0cc802a989fec53c9a6bfe9b306c71e73c1
+> ```
+
+### Checking that it works
+
+Activate your environment i.e. `source pyframework/bin/activate`, then try to import `neuro` and `caspian`:
+
+```console
+python -c "import neuro"
+python -c "import caspian"
+```
+
+If both of these commands work, you have likely successfully installed the framework and caspian. Probably.
+
+# Installing RobotSwarmSimulator (dev install)
+
+```console
+cd ~/neuromorphic
+if [[ -z "$VIRTUAL_ENV" ]]; then source framework/pyframework/bin/activate; fi
+git clone git@github.com:kenblu24/RobotSwarmSimulator.git || git clone https://github.com/kenblu24/RobotSwarmSimulator.git
+uv pip install -e RobotSwarmSimulator
+python -c "import swarmsim"
+```
+
+The fourth line tries to use an SSH link first, but you can't clone via SSH if you don't have perms to the RobotSwarmSimulator repository. If it fails, it'll try using the HTTPS link.
+
+# Downloading your fork of `neuroswarm`
+
+Go to your [fork of `neuroswarm`](https://github.com/GMU-ASRC/neuroswarm/forks?include=active%252Cinactive&page=1&period=2) and get the SSH link by clicking on the green `Code` button.  
+
+Now, `cd` to your project folder and clone your repo:
+
+    cd ~/neuromorphic 
+    git clone YOUR_REPO_URL turtwig
+
+Finally, install the `requirements.txt`:
+
+```console
+cd ~/neuromorphic
+if [[ -z "$VIRTUAL_ENV" ]]; then source framework/pyframework/bin/activate; fi
+cd turtwig
+uv pip install -r requirements.txt
+```
+
+# Checking if it works
+
+You should now be able to run this:
+
+    python experiment_tenn2.py run config/241104-121312-connorsim_snn_eons-v01 --caspian
+
+A window should appear (check your taskbar) with 6 agents milling in a circle, and then disappear.
