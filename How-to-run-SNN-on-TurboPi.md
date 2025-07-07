@@ -24,7 +24,7 @@ First, open the terminal in your pc and go to your chosen directory.
     * push your changes: `git push --set-upstream origin your-first-name/snn-milling`
 # Uploading Process:
 1. Go to the lab computer (Or any computer connected to the lab router), the password is `***REMOVED***`
-    * Open the terminal and run the following: `terminator -l default make n` where n is the number of turbopis 
+    * Open the terminal and run the following: `terminator -l defualt`
     * Set the terminals in the same group
     * Some shortcuts that will come in handy:
         * `ctrl+shift+b` is broadcast off
