@@ -1,11 +1,22 @@
 To get started, you'll need to ensure you have access to the [neuromorphic-utk workspace](https://bitbucket.org/neuromorphic-utk/workspace/repositories/) on BitBucket. Sign in using the same email you used to apply for access. If you see a non-empty list when signed in, then you have access.
 
+# Compatibility
 
-# WSL Installation
+You'll need one of the following operating systems:
+
+* Ubuntu 20.04 or newer (recommended)
+* MacOS
+* Windows with WSL (see section below)
+
+Those using other Linux distros or older versions of MacOS should read [this file](https://bitbucket.org/neuromorphic-utk/framework/src/master/markdown/python.md).
+
+## WSL Installation
 
 If you're on Windows, you'll need to run things through Windows Subsystem for Linux, or WSL. Use [this guide](https://kenblu24.github.io/RobotSwarmSimulator/guide/install-wsl.html) to install WSL. Once you're done, ensure you can open Ubuntu in Windows Terminal like so:
 
 <image src="https://github.com/user-attachments/assets/3cd15465-142a-4705-b234-aead3c5aec36" width='25%'>
+
+MacOS and Ubuntu users can skip this step.
 
 # Pyenv
 
