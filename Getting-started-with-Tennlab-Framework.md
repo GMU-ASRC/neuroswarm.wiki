@@ -133,6 +133,11 @@ This will do its own setup of the environment, clone `eons` to `framework/eons`,
 > cd eons; git checkout abe8b5222a2e26a43147a7ac0f0bbf718f512426
 > cd ../processors/caspian; git checkout ea9cc0cc802a989fec53c9a6bfe9b306c71e73c1
 > ```
+>
+> Then, `cd ~/neuromorphic/framework/` and try compiling the framework again:
+> ```console
+> bash scripts/update_env.sh clean
+> ```
 
 ### Checking that it works
 
