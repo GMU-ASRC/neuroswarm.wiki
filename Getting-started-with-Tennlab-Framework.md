@@ -106,7 +106,7 @@ Note that the contents of caspian should get cloned to `~/neuromorphic/framework
 Now, let's use `uv` and `virtualenv` to create and enter the virtual environment.
 
     pip install uv
-    uv pip install virtualenv
+    uv pip install virtualenv --system
     virtualenv pyframework
     source pyframework/bin/activate
 
