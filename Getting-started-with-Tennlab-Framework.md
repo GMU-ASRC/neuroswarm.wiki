@@ -116,6 +116,12 @@ Once you've activated the virtual environment and see `(pyframework)` at the beg
 
     uv pip install -r requirements.txt
 
+
+> [!note]
+> If you see this error: 
+> `RuntimeError: Unable to run "sdl-config". Please make sure a development version of SDL is installed.`
+> Then try running `sudo apt install libsdl2-dev` and then try again.
+
 ### Compiling framework
 
 To make the framework usable by Python, we need to compile it.
