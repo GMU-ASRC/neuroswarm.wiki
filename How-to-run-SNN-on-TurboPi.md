@@ -23,16 +23,15 @@ First, open the terminal in your pc and go to your chosen directory.
     * Commit your changes: `git commit`
     * push your changes: `git push --set-upstream origin your-first-name/snn-milling`
 # Uploading Process:
-1. Go to the lab computer (Or any computer connected to the lab router), the password is `***REMOVED***`
-    * Open the terminal and run the following: `terminator -l defualt`
+1. Go to the lab computer (Or any computer connected to the lab router)
+    * Open the terminal and run the following: `terminator -l default`
     * Set the terminals in the same group
     * Some shortcuts that will come in handy:
         * `ctrl+shift+b` is broadcast off
         * `ctrl+shift+alt+g` is broadcast group
 2. Now we will connect to all the TurboPis:
     * Type the following: `ssh pi@turbopi-` then broadcast off (`ctrl+shift+b`) and type in the numbers for each turbopi individually 
-    * After that turn on broadcast group (ctrl+shift+alt+g) and hit ENTER 
-    * It will ask for a password which is ***REMOVED***
+    * After that turn on broadcast group (ctrl+shift+alt+g) and hit ENTER
 3. Now that you are connected to the TurboPis and are broadcasting to all of them run the following commands:
     * `git switch main`
     * `git pull`    (to get up to date)
